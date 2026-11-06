@@ -9,6 +9,8 @@ My main areas of interest are...
  - equity in medical device design and application
  - equity in higher education
 
+For more information about what I do, check out [my LinkedIn](https://www.linkedin.com/in/wewightman/), [my OrcidID page](https://orcid.org/0000-0001-8468-470X), [my Google scholar page](https://scholar.google.com/citations?user=QUXoAd0AAAAJ&hl=en), or [my thesis advisor's website](https://kathynightingalelab.pratt.duke.edu/)
+
 - You can reach me through any of the following emails
   - wew12 at duke dot edu
 
